@@ -5,12 +5,12 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if author.googlescholar %}
-  You can also find my articles on <u><a href="{{author.googlescholar}}">my Google Scholar profile</a>.</u>
-{% endif %}
+{% assign papers = site.publications | sort: 'sort_key' | reverse %}
+{% for paper in papers %}
+## [{{ paper.title }}]({{ paper.url | relative_url }})
 
-{% include base_path %}
+{{ paper.authors }} · *{{ paper.venue }}*, {{ paper.year }}.
 
-{% for post in site.publications reversed %}
-  {% include archive-single.html %}
+{{ paper.excerpt }}
+
 {% endfor %}

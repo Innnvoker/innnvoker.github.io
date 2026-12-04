@@ -7,13 +7,13 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : " "
+title                    : "Yu Ji"
 title_separator          : "-"
 name                     : &name "Yu Ji"
-description              : &description "personal description"
+description              : &description "Research by Yu Ji on computer vision and interactive photography."
 url                      : "https://innnvoker.github.io" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "innnvoker/innnvoker.github.io"
+repository               : "Innnvoker/innnvoker.github.io"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
@@ -81,9 +81,9 @@ analytics:
 # Site Author
 author:
   name             : "Yu Ji"
-  avatar           : "profile.png"
-  bio              : "Nobody"
-  location         : "Santa Clara, US"
+  avatar           : "https://avatars.githubusercontent.com/u/46361354?s=240"
+  bio              : "Computer vision for photography"
+  location         : "Santa Clara, California"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=E6bu-3AAAAAJ&hl=en"
@@ -96,7 +96,7 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : "innnvoker"
+  github           : "Innnvoker"
   google_plus      :
   keybase          :
   instagram        :
@@ -123,6 +123,31 @@ include:
   - _pages
   - files
 exclude:
+  - _portfolio
+  - _posts
+  - _talks
+  - _teaching
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
+  - markdown_generator
+  - files/paper1.pdf
+  - CONTRIBUTING.md
+  - CHANGELOG.md
+  - README.md
+  - _pages/archive-layout-with-content.md
+  - _pages/category-archive.html
+  - _pages/collection-archive.html
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/page-archive.html
+  - _pages/portfolio.html
+  - _pages/tag-archive.html
+  - _pages/talkmap.html
+  - _pages/talks.html
+  - _pages/teaching.html
+  - _pages/terms.md
+  - _pages/year-archive.html
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
