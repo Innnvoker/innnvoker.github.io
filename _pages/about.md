@@ -15,16 +15,11 @@ I'm Yu Ji. My research at Santa Clara University focuses on human-computer inter
 
 {% assign instapose = site.publications | where: "permalink", "/publications/instapose/" | first %}
 
-### [{{ instapose.title }}]({{ instapose.url | relative_url }})
-
-{{ instapose.authors }}<br>
-*ICCV Workshops {{ instapose.year }}*
-
-[Paper (PDF)]({{ instapose.paper_url }}) · [GitHub (Dataset)]({{ instapose.repository_url }})
+### {{ instapose.title }}
 
 A pose that works on a staircase may look out of place on a beach. InstaPose helps photographers explore poses while they frame a shot. It finds photographs with similar surroundings and offers several distinct poses. The photographer can compare those examples in the moment and decide which one suits the shot.
 
-The ICCV Workshops paper describes the collection of 247,201 single-person photographs and evaluates the retrieval system. The GitHub repository explains how to request access to the dataset.
+[Paper (PDF)]({{ instapose.paper_url }}) · [GitHub (Dataset)]({{ instapose.repository_url }})
 
 ## Earlier work
 
