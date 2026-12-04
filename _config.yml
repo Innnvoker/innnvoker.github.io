@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Yu Ji"
 title_separator          : "-"
 name                     : &name "Yu Ji"
-description              : &description "Research by Yu Ji on computer vision and interactive photography."
+description              : &description "Yu Ji's research in human-computer interaction, computer vision, natural language processing, and agentic workflows."
 url                      : "https://innnvoker.github.io" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "Innnvoker/innnvoker.github.io"
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Yu Ji"
   avatar           : "https://avatars.githubusercontent.com/u/46361354?s=240"
-  bio              : "Computer vision for photography"
+  bio              : "Human-computer interaction researcher"
   location         : "Santa Clara, California"
   employer         :
   pubmed           : 

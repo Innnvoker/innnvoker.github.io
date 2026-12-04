@@ -1,6 +1,6 @@
 # Yu Ji's academic website
 
-The [website](https://innnvoker.github.io/) introduces Yu Ji's research in computer vision for photography and lists selected publications.
+The [website](https://innnvoker.github.io/) introduces Yu Ji's research in human-computer interaction, including the use of computer vision, natural language processing, and agentic workflows. It also lists selected publications.
 
 ## Preview locally
 

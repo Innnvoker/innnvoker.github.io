@@ -9,7 +9,7 @@ redirect_from:
 
 ### Santa Clara University
 
-Doctoral research in computer science and engineering. My work on InstaPose brings together scene retrieval, human pose estimation, and mobile photography.
+My doctoral research in computer science and engineering focuses on human-computer interaction. I work with vision and language models and explore how people can guide AI agents through multi-step tasks. In [InstaPose](/publications/instapose/), I used scene retrieval to give photographers a choice of poses while composing a picture.
 
 ### University of California, Santa Cruz
 
