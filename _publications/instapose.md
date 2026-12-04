@@ -6,12 +6,14 @@ authors: "Yu Ji and I-Han Hsiao"
 venue: "IEEE/CVF International Conference on Computer Vision Workshops"
 year: 2025
 sort_key: 3
+paper_url: "https://openaccess.thecvf.com/content/ICCV2025W/SAUAFG/papers/Ji_InstaPose_Scene-Aware_Pose_Recommendation_via_Vision_Transformers_and_Diversity-Optimized_Reranking_ICCVW_2025_paper.pdf"
+repository_url: "https://github.com/Innnvoker/InstaPose-Dataset"
 excerpt: "InstaPose retrieves photographs with similar surroundings and reranks them to offer a range of poses."
 author_profile: true
 ---
 
 Yu Ji and I-Han Hsiao · *IEEE/CVF International Conference on Computer Vision Workshops*, 2025.
 
-InstaPose retrieves photographs with similar surroundings and reranks them to offer a range of poses.
+[Paper (PDF)]({{ page.paper_url }}) · [GitHub (Dataset)]({{ page.repository_url }})
 
-[Read the open-access paper](https://openaccess.thecvf.com/content/ICCV2025W/SAUAFG/papers/Ji_InstaPose_Scene-Aware_Pose_Recommendation_via_Vision_Transformers_and_Diversity-Optimized_Reranking_ICCVW_2025_paper.pdf)
+InstaPose retrieves photographs with similar surroundings and reranks them to offer a range of poses.
