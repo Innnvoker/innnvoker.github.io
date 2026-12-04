@@ -9,7 +9,11 @@ redirect_from:
 
 ### Santa Clara University
 
-My doctoral research in computer science and engineering focuses on human-computer interaction. I work with vision and language models and explore how people can guide AI agents through multi-step tasks. In [InstaPose](/publications/instapose/), I used scene retrieval to give photographers a choice of poses while composing a picture.
+**Research focus**
+
+Human–Computer Interaction, with interests in adaptive systems and AI for learning
+
+My doctoral research in human–computer interaction is advised by [Professor I-Han Hsiao](https://www.scu.edu/engineering/faculty/hsiao-sharon-ihan/). I’m interested in how adaptive systems can help people learn a skill and decide what to try next. In [InstaPose](/publications/instapose/), for example, we use computer vision to suggest poses that fit the scene, so photographers can compare alternatives while framing a shot. I also explore how natural language processing and agentic workflows can let people ask for feedback and guide a system through a task.
 
 ### University of California, Santa Cruz
 
